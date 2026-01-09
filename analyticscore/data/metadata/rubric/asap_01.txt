@@ -1,0 +1,21 @@
+Rubric
+
+Needed Information:
+•	You need to know how much vinegar was used in each container.
+•	You need to know what type of vinegar was used in each container.
+•	You need to know what materials to test.
+•	You need to know what size/surface area of materials should be used.
+•	You need to know how long each sample was rinsed in distilled water.
+•	You need to know what drying method to use.
+•	You need to know what size/type of container to use.
+•	Other acceptable responses.
+
+3-Point Rubric:
+[Score 3]
+- The response describes three additional pieces of information that would be needed to accurately replicate the experiment.
+[Score 2]
+- The response describes two additional pieces of information that would be needed to accurately replicate the experiment.
+[Score 1]
+- The response describes one additional piece of information that would be needed to accurately replicate the experiment.
+[Score 0]
+- The response describes little or no accurate or relevant information from the acid rain investigation.

@@ -1,0 +1,9 @@
+[project]
+name = "analyticscore"
+version = "1.0"
+description = ""
+authors = []
+
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"

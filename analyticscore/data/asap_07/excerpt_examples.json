@@ -1,0 +1,116 @@
+{
+  "excerpt_description": [
+    "identifies Rose's (main character) character trait",
+    "includes detail from the story that supports the character trait"
+  ],
+  "examples": [
+    {
+      "sid": 18231,
+      "text": "Resentful, she is trying to just push away her feelings by hiding how she really feels about her dad going away for his job.",
+      "score1": 0,
+      "excerpts": {
+        "identifies Rose's (main character) character trait": "Resentful",
+        "includes detail from the story that supports the character trait": "she is trying to just push away her feelings by hiding how she really feels about her dad going away for his job."
+      }
+    },
+    {
+      "sid": 18279,
+      "text": "If i Identified on trait it would be that she cares about her family. This comes from her conversation with Anna, when she was talking about how she works to help her brother finish school.",
+      "score1": 2,
+      "excerpts": {
+        "identifies Rose's (main character) character trait": "If i Identified on trait it would be that she cares about her family.",
+        "includes detail from the story that supports the character trait": "This comes from her conversation with Anna, when she was talking about how she works to help her brother finish school."
+      }
+    },
+    {
+      "sid": 17316,
+      "text": "Rosa feels that she weiged down by her family, and theres is not much she can do about it.  The floashback that involved her brother  standing on top of her in the water, sybolizes herfeeling weiged down and no able to get much help.",
+      "score1": 0,
+      "excerpts": {
+        "identifies Rose's (main character) character trait": "Rosa feels that she weiged down by her family, and theres is not much she can do about it.",
+        "includes detail from the story that supports the character trait": "The floashback that involved her brother  standing on top of her in the water, sybolizes herfeeling weiged down and no able to get much help."
+      }
+    },
+    {
+      "sid": 18169,
+      "text": "During Rose's conversation with her aunt, the passage says, 'Rose didn't answer. If she told the truth, she would hurt her aunt.' I think this clearly identifys that she feels this need to help everyone. She feels like it's her duty to help her brother through college, and to protect her aunts feelings. In a lot of ways she has the leadership trait.",
+      "score1": 2,
+      "excerpts": {
+        "identifies Rose's (main character) character trait": "I think this clearly identifys that she feels this need to help everyone. In a lot of ways she has the leadership trait.",
+        "includes detail from the story that supports the character trait": "During Rose's conversation with her aunt, the passage says, 'Rose didn't answer. If she told the truth, she would hurt her aunt.' She feels like it's her duty to help her brother through college, and to protect her aunts feelings."
+      }
+    },
+    {
+      "sid": 17549,
+      "text": "shes stubern",
+      "score1": 0,
+      "excerpts": {
+        "identifies Rose's (main character) character trait": "shes stubern",
+        "includes detail from the story that supports the character trait": ""
+      }
+    },
+    {
+      "sid": 17187,
+      "text": "Rose is very caring towards her family. In the story, she doesn't want to tell her aunt that she is weighed down by all she is doing for Paul because she fells that this might discourage her mother and aunt.",
+      "score1": 2,
+      "excerpts": {
+        "identifies Rose's (main character) character trait": "Rose is very caring towards her family.",
+        "includes detail from the story that supports the character trait": "In the story, she doesn't want to tell her aunt that she is weighed down by all she is doing for Paul because she fells that this might discourage her mother and aunt."
+      }
+    },
+    {
+      "sid": 18622,
+      "text": "Rose is a loving, caring and very family orientated.",
+      "score1": 1,
+      "excerpts": {
+        "identifies Rose's (main character) character trait": "Rose is a loving, caring and very family orientated.",
+        "includes detail from the story that supports the character trait": ""
+      }
+    },
+    {
+      "sid": 17167,
+      "text": "One trait that can describe Rose based on her conversations with Anna or Aunt Kolab would be hard-working. She works hard in school, goes to work, and then helps around the house every day. Even her aunt understood how she might be 'weighed down' by the things she does.",
+      "score1": 1,
+      "excerpts": {
+        "identifies Rose's (main character) character trait": "One trait that can describe Rose based on her conversations with Anna or Aunt Kolab would be hard-working.",
+        "includes detail from the story that supports the character trait": "She works hard in school, goes to work, and then helps around the house every day. Even her aunt understood how she might be 'weighed down' by the things she does."
+      }
+    },
+    {
+      "sid": 17855,
+      "text": "Rose is caring as you can tell from both of the conversations she had in the story. In neither of the conversations does she want to hurt the other ones feelings so Rose hides her fellings to make sure the other is not hurt.",
+      "score1": 2,
+      "excerpts": {
+        "identifies Rose's (main character) character trait": "Rose is caring as you can tell from both of the conversations she had in the story.",
+        "includes detail from the story that supports the character trait": "In neither of the conversations does she want to hurt the other ones feelings so Rose hides her fellings to make sure the other is not hurt."
+      }
+    },
+    {
+      "sid": 17210,
+      "text": "She is a hardworker. 'From school she'd gone straight to the restaurant to work a four-hour shift, then straight home to help aunt Kolab prepare a quick supper. After that it was time to do homework.'",
+      "score1": 1,
+      "excerpts": {
+        "identifies Rose's (main character) character trait": "She is a hardworker. ",
+        "includes detail from the story that supports the character trait": "'From school she'd gone straight to the restaurant to work a four-hour shift, then straight home to help aunt Kolab prepare a quick supper. After that it was time to do homework.'"
+      }
+    },
+    {
+      "sid": 18576,
+      "text": "Anna rolled her eyes and shoved her chair away from the table.",
+      "score1": 0,
+      "excerpts": {
+        "identifies Rose's (main character) character trait": "",
+        "includes detail from the story that supports the character trait": "Anna rolled her eyes and shoved her chair away from the table."
+      }
+    },
+    {
+      "sid": 17944,
+      "text": "She is a selfless person. An example of this is how she is willing to help out around the house even though it stresses her out because she realizes how it will improve her family's future.",
+      "score1": 1,
+      "excerpts": {
+        "identifies Rose's (main character) character trait": "She is a selfless person.",
+        "includes detail from the story that supports the character trait": "An example of this is how she is willing to help out around the house even though it stresses her out because she realizes how it will improve her family's future."
+      }
+    }
+  ]
+}
